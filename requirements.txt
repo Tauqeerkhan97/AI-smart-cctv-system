@@ -16,3 +16,6 @@ gunicorn>=20.1.0
 lightphe>=0.0.15
 lightdsa>=0.0.3
 python-dotenv>=1.0.1
+
+lightdsa>=0.2.4
+lightdsa>=1.0.6
