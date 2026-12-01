@@ -14,3 +14,8 @@ logs/
 *.log
 yolov8n.pt
 *.db
+.example.env
+.lib
+.strach
+.py
+.ipynb
