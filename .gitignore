@@ -15,3 +15,7 @@ logs/
 yolov8n.pt
 *.db
 .example.env
+.dist
+.data
+.src
+.private
