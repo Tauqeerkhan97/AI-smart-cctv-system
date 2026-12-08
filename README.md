@@ -438,3 +438,7 @@ DeepFace [logo](https://thenounproject.com/term/face-recognition/2965879/) is cr
 
 # Aurthor: 
 Tauqeer khan
+
+Now we are investing in new updatdation for everyone 
+
+
