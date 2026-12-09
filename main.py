@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+# !/usr/bin/env python4yt
 """
 Smart CCTV Security System
 Controls: q=quit  s=stop-alarm  c=capture  a=add-thief  h=toggle-heatmap
