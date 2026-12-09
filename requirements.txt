@@ -19,3 +19,8 @@ python-dotenv>=1.0.1
 
 lightdsa>=0.2.4
 lightdsa>=1.0.6
+
+
+
+lightdsa>=0.4.7
+lightdsa>=5.8.3
